@@ -1,0 +1,40 @@
+{
+  "name": "locatorjs-nextjs-experimental",
+  "version": "0.3.0",
+  "description": "Experimental Next.js plugin for LocatorJS - adds data-source attributes to JSX elements for debugging. Works with webpack and Turbopack.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "loader.js",
+    "README.md"
+  ],
+  "keywords": [
+    "locatorjs",
+    "nextjs",
+    "react",
+    "debugging",
+    "devtools",
+    "turbopack",
+    "webpack",
+    "jsx",
+    "developer-tools"
+  ],
+  "author": "Strajk",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/parser": "^7.0.0",
+    "@babel/traverse": "^7.0.0",
+    "magic-string": "^0.30.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Strajk/locatorjs-nextjs-experimental.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Strajk/locatorjs-nextjs-experimental/issues"
+  },
+  "homepage": "https://github.com/Strajk/locatorjs-nextjs-experimental#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
